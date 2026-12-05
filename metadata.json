@@ -1,0 +1,6 @@
+{
+  "name": "Rana AI Clips",
+  "description": "Free AI video clipping studio that turns YouTube, Instagram, and local videos into vertical 9:16 short clips with accurate bottom-centered subtitles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
